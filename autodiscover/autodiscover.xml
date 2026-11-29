@@ -7,7 +7,7 @@
            <Protocol>
                <Type>IMAP</Type>
                <TTL>0</TTL>
-               <Server>m-imap.easymailcontrol.com</Server>
+               <Server>mail.unmail.uk</Server>
                <Port>993</Port>
                <DomainRequired>off</DomainRequired>
                <LoginName></LoginName>
@@ -18,7 +18,7 @@
            <Protocol>
                <Type>IMAP</Type>
                <TTL>0</TTL>
-               <Server>m-imap.easymailcontrol.com</Server>
+               <Server>mail.unmail.uk</Server>
                <Port>143</Port>
                <DomainRequired>off</DomainRequired>
                <LoginName></LoginName>
@@ -29,7 +29,7 @@
            <Protocol>
                <Type>POP3</Type>
                <TTL>0</TTL>
-               <Server>m-pop.easymailcontrol.com</Server>
+               <Server>mail.unmail.uk</Server>
                <Port>995</Port>
                <DomainRequired>off</DomainRequired>
                <LoginName></LoginName>
@@ -40,7 +40,7 @@
            <Protocol>
                <Type>POP3</Type>
                <TTL>0</TTL>
-               <Server>m-pop.easymailcontrol.com</Server>
+               <Server>mail.unmail.uk</Server>
                <Port>110</Port>
                <DomainRequired>off</DomainRequired>
                <LoginName></LoginName>
@@ -51,7 +51,7 @@
            <Protocol>
                <Type>SMTP</Type>
                <TTL>0</TTL>
-               <Server>m-smtp.easymailcontrol.com</Server>
+               <Server>mail.unmail.uk</Server>
                <Port>587</Port>
                <DomainRequired>off</DomainRequired>
                <LoginName></LoginName>
