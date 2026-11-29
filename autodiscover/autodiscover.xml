@@ -52,7 +52,7 @@
                <Type>SMTP</Type>
                <TTL>0</TTL>
                <Server>mail.unmail.uk</Server>
-               <Port>587</Port>
+               <Port>465</Port>
                <DomainRequired>off</DomainRequired>
                <LoginName></LoginName>
                <SPA>off</SPA>
@@ -60,7 +60,33 @@
                <AuthRequired>on</AuthRequired>
                <UsePOPAuth>off</UsePOPAuth>
                <SMTPLast>off</SMTPLast>
-           </Protocol>   
+           </Protocol>
+           <Protocol>
+               <Type>SMTP</Type>
+               <TTL>0</TTL>
+               <Server>mail.unmail.uk</Server>
+               <Port>587</Port>
+               <DomainRequired>off</DomainRequired>
+               <LoginName></LoginName>
+               <SPA>off</SPA>
+               <Encryption>TLS</Encryption>
+               <AuthRequired>on</AuthRequired>
+               <UsePOPAuth>off</UsePOPAuth>
+               <SMTPLast>off</SMTPLast>
+           </Protocol>
+           <Protocol>
+               <Type>SMTP</Type>
+               <TTL>0</TTL>
+               <Server>mail.unmail.uk</Server>
+               <Port>25</Port>
+               <DomainRequired>off</DomainRequired>
+               <LoginName></LoginName>
+               <SPA>off</SPA>
+               <Encryption>None</Encryption>
+               <AuthRequired>on</AuthRequired>
+               <UsePOPAuth>off</UsePOPAuth>
+               <SMTPLast>off</SMTPLast>
+           </Protocol>
        </Account>
    </Response>
 </Autodiscover>
