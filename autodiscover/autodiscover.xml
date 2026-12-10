@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Autodiscover xmlns="http://schemas.microsoft.com/exchange/autodiscover/responseschema/2006">
   <Response xmlns="http://schemas.microsoft.com/exchange/autodiscover/outlook/responseschema/2006a">
+       <User>
+           <DisplayName>Yandex Mail</DisplayName>
+       </User>
        <Account>
            <AccountType>email</AccountType>
+           <Action>settings</Action>
+           <ServiceHome>https://mail.yandex.com</ServiceHome>
            <Action>settings</Action>
            <Protocol>
                <Type>IMAP</Type>
@@ -34,8 +39,10 @@
                <DomainRequired>off</DomainRequired>
                <LoginName></LoginName>
                <SPA>off</SPA>
-               <SSL>on</SSL>
+               <Encryption>SSL</Encryption>
                <AuthRequired>on</AuthRequired>
+               <UsePOPAuth>off</UsePOPAuth>
+               <SMTPLast>off</SMTPLast>
            </Protocol>
            <Protocol>
                <Type>SMTP</Type>
@@ -45,9 +52,11 @@
                <DomainRequired>off</DomainRequired>
                <LoginName></LoginName>
                <SPA>off</SPA>
-               <SSL>on</SSL>
+               <Encryption>TLS</Encryption>
                <AuthRequired>on</AuthRequired>
-           </Protocol>   
+               <UsePOPAuth>off</UsePOPAuth>
+               <SMTPLast>off</SMTPLast>
+           </Protocol>
        </Account>
    </Response>
 </Autodiscover>
